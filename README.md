@@ -1,7 +1,7 @@
-#Halo!
+# Halo!
 Ini repository pertamaku di GitHub.
 
-##Target:
+## Target:
 - Belajar Git
 - Belajar GitHub
 - Belajar Python
